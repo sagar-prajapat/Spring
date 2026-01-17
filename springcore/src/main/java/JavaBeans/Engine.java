@@ -1,0 +1,19 @@
+package JavaBeans;
+
+import org.springframework.beans.factory.annotation.Value;
+import org.springframework.stereotype.Component;
+
+import lombok.Getter;
+import lombok.Setter;
+
+@Component
+@Getter
+@Setter
+public class Engine {
+
+	@Value("${Engine.cc}")
+	double cc;
+	
+	@Value("${Engine.type}")
+	String type;
+}
